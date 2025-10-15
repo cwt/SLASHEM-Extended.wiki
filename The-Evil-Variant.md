@@ -1,4 +1,4 @@
-The evilvariant mode of SLEX tries to turn the game into the [Evil Variant](Evil-Variant.md) - that is, it implements some of the most evil patch ideas from the IRC, and some player-hostile features from other NetHack variants. Sometimes those are specifically made even worse than they are in their respective original variants.
+The evilvariant mode of SLEX tries to turn the game into the [Evil Variant](Evil-Variant) - that is, it implements some of the most evil patch ideas from the IRC, and some player-hostile features from other NetHack variants. Sometimes those are specifically made even worse than they are in their respective original variants.
 
 It can be activated by adding the following line to the configuration file:
 
@@ -16,20 +16,20 @@ Here's a list of changes that are enabled by picking the evilvariant (hybrid) ra
 * Cannibalism increases divine anger by one every time the player commits it.
 * Ragnarok can instakill the player and their pets.
 * Eating slimy, oily, wobbly, jelly etc. corpses will give temporary slippery hands.
-* Even if a corpse eaten by the player is tainted, it will take the full time to eat it and the player can't forcibly interrupt it (from [Grunthack](Grunthack.md)).
+* Even if a corpse eaten by the player is tainted, it will take the full time to eat it and the player can't forcibly interrupt it (from [Grunthack](Grunthack)).
 * Engraving is impossible while the player is held by a monster.
 * The first instance of "Elbereth" in a string the player is trying to engrave will always misengrave, so you need to either write "Elbe" then "reth" or "ElberethElbereth", and both of these will require two turns to complete before you can have a fully working engraving.
-* The player doesn't gain alignment for killing monsters (from [Nethack Fourk](Nethack-Fourk.md)).
+* The player doesn't gain alignment for killing monsters (from [Nethack Fourk](Nethack-Fourk)).
 * Being engulfed by a monster often afflicts the player with the confusion status effect in addition to whatever the engulfing attack normally does.
 * All Z-class monsters possess an additional sickness-inducing melee attack, and all M-class monsters possess an additional itemcursing melee attack.
 * If a monster steals items from the player, there is no message indicating what the stolen item actually is.
 * The "erase all data" artifact scroll will delete the player's data even if a monster reads it.
-* Wands of slow monster zapped by monsters will afflict the player with long-lasting inertia (from [FIQhack](FIQhack.md)).
-* If a monster zaps an elemental attack wand or plays an elemental damage horn, the player's items will be destroyed by the element in question, even if the actual beam didn't hit or was reflected. This is done to simulate the [Wand Destruction Patch](Wands-Balance-Patch.md).
+* Wands of slow monster zapped by monsters will afflict the player with long-lasting inertia (from [FIQhack](FIQhack)).
+* If a monster zaps an elemental attack wand or plays an elemental damage horn, the player's items will be destroyed by the element in question, even if the actual beam didn't hit or was reflected. This is done to simulate the [Wand Destruction Patch](Wands-Balance-Patch).
 * Armor pieces with magical properties won't display that they have such properties unless they are identified.
 * If the player opens a cursed bag of holding, they aren't told what items have vanished, there's just a generic "Stuff has vanished" message.
 * Gods are harder to mollify the angrier they are, i.e. the level that a sacrifice must have to have any chance of mollifying the gods is higher.
-* All temple priests are [elder priest](elder-priest.md)s.
+* All temple priests are [elder priest](elder-priest)s.
 * Player characters whose intelligence is below 8 may screw up when reading a scroll and get the confused effect.
 * The game says "Palim-Palim" and "Buh-Bye" instead of "Hello" and "Goodbye".
 * If the player is level-drained and thereby loses proficiency in a skill, the skill point is not refunded but instead becomes lost forever.

@@ -1,4 +1,4 @@
-On a Friday the 13th, [SLASH'EM Extended](SLASH'EM-Extended.md) makes a bunch of gameplay changes designed to significantly increase game difficulty. There's also the "elmstreet" birth option that mirrors this effect, which can be activated by adding the following line to the configuration file:
+On a Friday the 13th, [SLASH'EM Extended](SLASH'EM-Extended) makes a bunch of gameplay changes designed to significantly increase game difficulty. There's also the "elmstreet" birth option that mirrors this effect, which can be activated by adding the following line to the configuration file:
 
 <code>OPTIONS=elmstreet</code>
 
@@ -63,4 +63,4 @@ Here's a (probably incomplete) list of changes that are activated by playing on 
 * Experience drain attacks and effects will take off more of the player's experience points on average and are therefore also more likely to actually drain a level.
 * Demon lords that can be bribed will require twice as much gold to bribe.
 
-Also, a lot of [The Evil Variant](The-Evil-Variant.md) effects are in lesser effect during a Friday the 13th: many things on the Evil Variant list have a 20% chance of being active (usually rolled whenever the effect in question is used, so e.g. eating slimy corpses will give slippery hands 1 out of 5 times). Of course, having both Friday the 13th and the evil variant active means that the evil variant effects are in full effect, all the time (so eating a slimy corpse under those conditions will always give slippery hands).
+Also, a lot of [The Evil Variant](The-Evil-Variant) effects are in lesser effect during a Friday the 13th: many things on the Evil Variant list have a 20% chance of being active (usually rolled whenever the effect in question is used, so e.g. eating slimy corpses will give slippery hands 1 out of 5 times). Of course, having both Friday the 13th and the evil variant active means that the evil variant effects are in full effect, all the time (so eating a slimy corpse under those conditions will always give slippery hands).
