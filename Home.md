@@ -316,5 +316,3 @@ On FreeBSD (and probably on other BSDs too) the binary will be in `~/slex`
 * [Bluescreenofdeath's user talk page.](User_talk:Bluescreenofdeath)
 
 **Note:** featured
-[
-[
