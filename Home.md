@@ -56,7 +56,7 @@ This section is a '''must read''' for new players. It tries to give advice on a 
 
 [http://forum.rpg.net/showthread.php?723346-(Let-s-Play!)-Slash-EM-Extended-a-NetHack-fork/page7 A screenshot Let's Play] by the creator herself, showing off a lot of this variant's features. Audience participation is encouraged by e.g. suggesting role/race combinations for Amy to play.
 
-[SlashTHEM Extended](SlashTHEM-Extended.md), the variant inside a variant! This explains how to activate the special playing mode, as well as detailing the differences in gameplay it entails.
+[SlashTHEM Extended](SlashTHEM-Extended), the variant inside a variant! This explains how to activate the special playing mode, as well as detailing the differences in gameplay it entails.
 
 [The Evil Variant](The-Evil-Variant), a special playing mode that makes SLASH'EM Extended much harder in very unfair ways!
 
