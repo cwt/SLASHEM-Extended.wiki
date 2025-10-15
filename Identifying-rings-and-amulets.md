@@ -12,10 +12,8 @@ Of course, if you have a duplicate of the ring you dropped, you can always name 
 Note that most messages require that you are not blind, and the ring of hunger requires that there is a (preferably worthless) object already on the sink.
 If these are not the case, you will just get "You hear the ring bouncing down the drain pipe."
 
-|NetHack message|
-|Type of ring|
-|Notes|
-|---|
+|NetHack message|Type of ring|Notes|
+|---|---|---|
 |You thought your [ring] got lost in the sink, but there it is!|
 |searching|
 |Ring is not lost|
@@ -295,9 +293,8 @@ Of course, if you have a duplicate of the amulet you dropped, you can always nam
 
 There is a 75% chance that the amulet will be preserved. If that happens, there is a 33% chance that it becomes cursed with no message, so a previously pet-tested amulet may become unsafe after testing it this way, and a separate 33% chance that the amulet rusts if it was made of a rustprone material. A thoroughly rusty amulet will always rust away when dropped down a toilet. If the amulet was not preserved, "Something comes out of the toilet!" and d6 hostile out of depth monsters are summoned.
 
-|NetHack message|
-|Type of amulet|
-|---|
+|NetHack message|Type of amulet|
+|---|---|
 |Suddenly the toilet seems to be made for the opposite gender!|
 |amulet of change|
 |It seems the toilet has found inner peace.|
