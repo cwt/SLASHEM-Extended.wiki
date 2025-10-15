@@ -4,14 +4,8 @@ Players can change the base material of an item by using a material kit, which w
 
 Turning on the "materialglyph" option will show abbreviations for items' materials in inventory and also in some messages.
 
-|Material|
-|Type|
-|Rustable|
-|Corrodeable|
-|Burnable|
-|Rottable|
-|Additional info|
-|---|
+|Material|Type|Rustable|Corrodeable|Burnable|Rottable|Additional info|
+|---|---|---|---|---|---|---|
 |Mysterious|Inedible|n|n|y|y||
 |Liquid|?|n|n|n|n||
 |Wax|Organic|n|n|y|y||
