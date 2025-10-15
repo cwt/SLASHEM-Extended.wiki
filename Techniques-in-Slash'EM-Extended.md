@@ -1,7 +1,6 @@
-Techniques originated in [[SLASH'EM]] but have been expanded in [[Slash'EM Extended]]. Many additional techniques were added and attempts were made to better integrate them into the game. Using a technique can now train the corresponding "techniques" skill if the player character has it, and with higher skill the average timeout of techniques is lower so they can be used more often. When a technique becomes available again, the player now gets a message telling them about it. Also, every character starts with at least a few basic techniques and can learn specific ones by enhancing the right skills. Other than that, the techniques learned upon leveling up depend on the chosen role and race. Some characters may learn random techniques from leveling up, and artifacts exist that allow the player to learn additional ones.
+Techniques originated in SLASH'EM but have been expanded in Slash'EM Extended. Many additional techniques were added and attempts were made to better integrate them into the game. Using a technique can now train the corresponding "techniques" skill if the player character has it, and with higher skill the average timeout of techniques is lower so they can be used more often. When a technique becomes available again, the player now gets a message telling them about it. Also, every character starts with at least a few basic techniques and can learn specific ones by enhancing the right skills. Other than that, the techniques learned upon leveling up depend on the chosen role and race. Some characters may learn random techniques from leveling up, and artifacts exist that allow the player to learn additional ones.
 
 This page tries to list the various techniques that exist in the game with explanations on what they do.
-
 
 * berserk: Increases the damage done by the player's attacks for a period of time.
 * kiii: Increases the damage done by the player's attacks for a period of time.
@@ -13,7 +12,7 @@ This page tries to list the various techniques that exist in the game with expla
 * eviscerate: Requires the player to be bare-handed and not polymorphed, and temporarily increases the damage done with unarmed attacks.
 * healing hands: Using it cures sickness or sliming, or if not suffering from those effects it heals some lost hit points.
 * calm steed: Requires the player to be riding, and increases the steed's tameness.
-* turn undead: See [[Turn undead]].
+* turn undead: See Turn undead.
 * vanish: Temporarily makes the player very fast and invisible.
 * cutthroat: Requires a bladed weapon to be in the player's main hand, and allows a very powerful attack on an adjacent monster. If that monster has a head, there's a chance to instakill it.
 * blessing: The player can select an item in open inventory, which will go from cursed to uncursed, or from uncursed to blessed. SLEX's usual rules for manipulating stacks apply, so using this on a stack of 3 uncursed scrolls of enchant weapon for example only has a 1 in 3 chance of success.
@@ -29,7 +28,7 @@ This page tries to list the various techniques that exist in the game with expla
 * ward against flame: Gives temporary fire resistance.
 * ward against ice: Gives temporary cold resistance.
 * ward against lightning: Gives temporary shock resistance.
-* tinker: The player tries to upgrade the currently wielded object, but it takes a long while and can be interrupted. One possible use is to try to transform an elven cloak into a cloak of magic resistance. [[Upgrading objects]] has more info.
+* tinker: The player tries to upgrade the currently wielded object, but it takes a long while and can be interrupted. One possible use is to try to transform an elven cloak into a cloak of magic resistance. Upgrading objects has more info.
 * rage eruption: The player's hit points are increased to a very high value for a while, but it will slowly bleed off to the original maximum.
 * blink: Slows down the flow of time for a few turns, allowing the player to act faster in relation to the monsters.
 * chi strike: Used for martial arts, and enhances the player's unarmed strikes with mana for a while. It ends if the player performs a melee attack while having no mana left.
@@ -38,7 +37,7 @@ This page tries to list the various techniques that exist in the game with expla
 * disarm: Learned by reaching skilled in a weapon, and requires the player to be wielding a weapon that is at least skilled. Then the player can try to disarm an adjacent foe, which can either knock their weapon away or destroy it outright.
 * dazzle: The player fires a beam that can paralyze the first monster it hits, but higher-level monsters often resist.
 * chained blitz: Allows the player to use several martial arts-related techniques in a single turn, by entering a sequence of keys. The first move can be either a starter or a chain move, the last move can be a finisher or a chain move, and all the moves in between have to be chain moves. Maximum amount of moves that can be used at once is techlevel/5 rounded down.
-* pummel: Allows a bare-handed player character to strike several times in a single turn. Unlike SLASH'EM, this can be used while polymorphed in SLEX, where it's absurdly powerful because the player will get several hits with all of their polymorphed form's melee attacks, so e.g. a marilith can get up to 6*4=24 strikes per turn for massive damage. Combining this with chained blitz may allow the player to one-shot [[Demogorgon]].
+* pummel: Allows a bare-handed player character to strike several times in a single turn. Unlike SLASH'EM, this can be used while polymorphed in SLEX, where it's absurdly powerful because the player will get several hits with all of their polymorphed form's melee attacks, so e.g. a marilith can get up to 6*4=24 strikes per turn for massive damage. Combining this with chained blitz may allow the player to one-shot Demogorgon.
 * ground slam: Martial arts technique that slams the adjacent target into the ground, creating a crater (pit).
 * air dash: The player moves several squares in a single turn, but it has to be in a straight line.
 * power surge: The player's Pw is set to a very large amount, but slowly bleeds off to the original value. If the player's actual Pw is zero while it's still bleeding off, it harmlessly reduces the maximum Pw to the original maximum, so it can be a good strategy to cast as many spells as possible during the bleedoff period.

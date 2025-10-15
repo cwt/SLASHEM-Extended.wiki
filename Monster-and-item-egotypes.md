@@ -1,8 +1,8 @@
-This page lists the various egotypes that monsters and items can have in [[Slash'EM Extended]], including descriptions of what they do.
+This page lists the various egotypes that monsters and items can have in Slash'EM Extended, including descriptions of what they do.
 
 == Monster Egotypes ==
 
-Every [[monster]] can be created with egotypes, in which case it will be highlighted yellow. Monsters can also gain egotypes via the wand or potion of mutation, and lose them by getting cancelled.
+Every monster can be created with egotypes, in which case it will be highlighted yellow. Monsters can also gain egotypes via the wand or potion of mutation, and lose them by getting cancelled.
 
 It is theoretically possible for monsters to have dozens of egotypes, which will all be in effect simultaneously. Also, occasionally the monster will not have the egotypes added to its name, which means they are hidden; a yellow-highlighted monster that doesn't show egotype names doesn't lack egotypes, so beware!
 
@@ -109,9 +109,9 @@ It is theoretically possible for monsters to have dozens of egotypes, which will
 
 == Item Egotypes ==
 
-Only [[armor]]s (including [[gloves]], [[boots]], [[helmet]]s, [[shield]]s, [[cloak]]s and [[shirt]]s) can currently have an egotype, and every item can only have one egotype. They can be generated with them, or occasionally an item will gain a random egotype by a [[scroll of enchant armor]].
+Only armors (including gloves, boots, helmets, shields, cloaks and shirts) can currently have an egotype, and every item can only have one egotype. They can be generated with them, or occasionally an item will gain a random egotype by a scroll of enchant armor.
 
-Unidentified armors with egotypes display as "an enchanted [[foo]]". In order to determine the nature of the enchantment, the player can either [[identify]] the item or wear it. Beware: Not all egotypes are beneficial, and the armor might be cursed, so wear-testing them is not always a good idea.
+Unidentified armors with egotypes display as "an enchanted foo". In order to determine the nature of the enchantment, the player can either identify the item or wear it. Beware: Not all egotypes are beneficial, and the armor might be cursed, so wear-testing them is not always a good idea.
 
 Wear an egotype armor in order to get the enchantment's effect. Currently, monsters do not gain any special effects from these.
 
@@ -124,7 +124,7 @@ Wear an egotype armor in order to get the enchantment's effect. Currently, monst
 * of conflict
 * of confusion
 * of confusion resistance
-* of curse resistance (protects from the "curse items" monster spell, similar to [[Magicbane]])
+* of curse resistance (protects from the "curse items" monster spell, similar to Magicbane)
 * of death ray resistance
 * of disintegration resistance
 * of displacement
@@ -145,7 +145,7 @@ Wear an egotype armor in order to get the enchantment's effect. Currently, monst
 * of improved vision (player can see an extra space in the dark)
 * of infravision
 * of invisibility
-* of keen memory (provides resistance to [[amnesia]])
+* of keen memory (provides resistance to amnesia)
 * of legscratching (player has wounded legs as long as the item is worn)
 * of levitation
 * of magical breathing
@@ -162,13 +162,13 @@ Wear an egotype armor in order to get the enchantment's effect. Currently, monst
 * of quad attacks (this slows down the player by 50% but allows them to attack four times per turn)
 * of reflection
 * of regeneration
-* of searching (like wielding [[Excalibur]] or wearing a [[ring of searching]])
+* of searching (like wielding Excalibur or wearing a ring of searching)
 * of see invisible
 * of shock resistance
 * of sickness resistance
 * of sleep resistance
 * of slow digestion
-* of speed (this makes the player very fast, like a pair of [[speed boots]])
+* of speed (this makes the player very fast, like a pair of speed boots)
 * of stealth
 * of stun
 * of stun resistance
@@ -178,7 +178,7 @@ Wear an egotype armor in order to get the enchantment's effect. Currently, monst
 * of telepathy
 * of teleport control
 * of teleportitis
-* of the Force (increases the power of the [[force]] extended command if it is used on monsters)
+* of the Force (increases the power of the force extended command if it is used on monsters)
 * of trap revealing (every turn there is a chance of detecting some of the traps on the current dungeon level)
 * of undead warning
 * of wallwalking

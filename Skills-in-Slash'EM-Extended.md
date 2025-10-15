@@ -1,4 +1,4 @@
-[[SLASH'EM Extended]] adds a whole bunch of new skills to the game. This page attempts to explain what they do. For players who are new at the game, it's recommended to enhance everything as soon as possible; the player gets so many skill slots that running out won't be a problem for a long while, and inexperienced players in particular will be slightly more likely to survive if they do enhance their skills compared to if they don't.
+SLASH'EM Extended adds a whole bunch of new skills to the game. This page attempts to explain what they do. For players who are new at the game, it's recommended to enhance everything as soon as possible; the player gets so many skill slots that running out won't be a problem for a long while, and inexperienced players in particular will be slightly more likely to survive if they do enhance their skills compared to if they don't.
 
 * '''High heels''' improves the player's AC, charisma and kick damage when wearing high heels, and adds speed boosts at Master. If the player is restricted in this skill, wearing any high-heeled footwear will have a negative effect depending on the type of heel!
 * '''General combat''' improves to-hit and to-damage with all melee weapons and also reduces the risk of the weapon dulling on hit.
@@ -8,7 +8,7 @@
 * '''Polymorphing''' is strictly for self-polymorphing only. It affects duration of the player's polymorph, reduces the risk of breaking armor when polymorphing into something large, increases damage of the polymorphed form's attacks, makes it more likely for the player to take "difficult" forms with polymorph control, and more. Trained only by actually polymorphing into a monster. This skill has '''no effect''' on player's attempts to polymorph items or monsters.
 * '''Devices''' reduces the odds that a chargeable item (wands, spellbooks, certain tools) loses a charge when used. This skill does nothing on very powerful items like the wand of wishing, but it will come in handy for e.g. wands of death because the player will get more uses out of them on average.
 * '''Searching''' increases the chance that the player finds something when using the 's'earch command. This skill is especially useful if the player also has the autosearching in/extrinsic, because it also increases the chance that autosearching finds something.
-* '''Spirituality''' makes the prayer timeout faster, i.e. with higher skill the player may pray more often. It also governs saving throw granted from magic cancellation: at Unskilled, MC3 only offers 75% protection from e.g. disenchantment attacks, with every skill point adding 3% chance. Refer to [[https://nethackwiki.com/wiki/User:Bluescreenofdeath/Skills#Magic_cancellation]] for more details.
+* '''Spirituality''' makes the prayer timeout faster, i.e. with higher skill the player may pray more often. It also governs saving throw granted from magic cancellation: at Unskilled, MC3 only offers 75% protection from e.g. disenchantment attacks, with every skill point adding 3% chance. Refer to https://nethackwiki.com/wiki/User:Bluescreenofdeath/Skills#Magic_cancellation for more details.
 * '''Petkeeping''' increases the damage output of pets and their healing rate, makes them more resistant to untaming effects, and allows them to follow the player to other levels even when not directly adjacent, with the radius depending on skill level. If the pet isn't directly adjacent, there is a y/n question whether the player really wants to take the pet along, to ensure that higher skill levels don't arbitrarily make it harder to leave unwanted pets behind.
 * '''Missile weapons''' increases to-hit and multishot bonuses with all projectile weapons, and for those where the projectiles have a chance of breaking (mulching), higher skill reduces the mulching rate.
 * '''Techniques''' speeds up the timeout of all techniques, allowing them to be used more often.
@@ -40,39 +40,26 @@
 
 === Magic cancellation ===
 
-{|class="wikitable"
-!MC
-!Restricted/Unskilled
-!Basic
-!Skilled
-!Expert
-!Master
-!Grand Master
-|-
-|0||0||0||0||0||0||0
-|-
-|1||33||33||33||33||33||33
-|-
-|2||66||66||66||66||66||66
-|-
-|3||75||78||81||84||87||90
-|-
-|4||81,25||83,5||85,75||88||90,25||92,5
-|-
-|5||85||86,8||88,6||90,4||92,2||94
-|-
-|6||87,5||89||90,5||92||93,5||95
-|-
-|7||89,29||90,57||91,86||93,14||94,43||95,71
-|-
-|8||90,63||91,75||92,88||94||95,13||96,25
-|-
-|9||91,67||92,67||93,67||94,67||95,67||96,67
-|-
-|10||92,5||93,4||94,3||95,2||96,1||97
-|-
-|11||93,18||94||94,81||95,64||96,45||97,27
-|}
+|MC|
+|Restricted/Unskilled|
+|Basic|
+|Skilled|
+|Expert|
+|Master|
+|Grand Master|
+|---|
+|0|0|0|0|0|0|0|
+|1|33|33|33|33|33|33|
+|2|66|66|66|66|66|66|
+|3|75|78|81|84|87|90|
+|4|81,25|83,5|85,75|88|90,25|92,5|
+|5|85|86,8|88,6|90,4|92,2|94|
+|6|87,5|89|90,5|92|93,5|95|
+|7|89,29|90,57|91,86|93,14|94,43|95,71|
+|8|90,63|91,75|92,88|94|95,13|96,25|
+|9|91,67|92,67|93,67|94,67|95,67|96,67|
+|10|92,5|93,4|94,3|95,2|96,1|97|
+|11|93,18|94|94,81|95,64|96,45|97,27|
 
 === Techniques unlocked by skills ===
 

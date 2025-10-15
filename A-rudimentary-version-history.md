@@ -1,4 +1,4 @@
-This page is supposed to be a rudimentary version history of [[Slash'EM Extended]]. Unfortunately there is no exact date/version number associated with most of these features; the ones at the top of this list are from recent versions, while the ones at the bottom have been there for a long time already. This list also isn't complete. You should refer to history2.txt in the repo instead.
+This page is supposed to be a rudimentary version history of Slash'EM Extended. Unfortunately there is no exact date/version number associated with most of these features; the ones at the top of this list are from recent versions, while the ones at the bottom have been there for a long time already. This list also isn't complete. You should refer to history2.txt in the repo instead.
 
 * Angering a god will summon hostile Kops and Sephiroth, and there's also a higher chance of receiving a smite.
 * Neutral god minions have been beefed up; they were too weak.
@@ -83,4 +83,4 @@ This page is supposed to be a rudimentary version history of [[Slash'EM Extended
 * Tins created by the player can have szechuan, sauteed etc. food in them (used to always be homemade or rotten).
 * Alignment penalties for doing things like attacking fleeing monsters as a Knight have been increased.
 
-There are many more features that make Slash'EM Extended unique, though; probably too many to list them all... Refer to the main [[Slash'EM Extended]] page to see an overview of the important ones. --[[User:Bluescreenofdeath|Bluescreenofdeath]] ([[User talk:Bluescreenofdeath|talk]]) 09:46, 6 June 2014 (UTC)
+There are many more features that make Slash'EM Extended unique, though; probably too many to list them all... Refer to the main Slash'EM Extended page to see an overview of the important ones. --Bluescreenofdeath (talk) 09:46, 6 June 2014 (UTC)
