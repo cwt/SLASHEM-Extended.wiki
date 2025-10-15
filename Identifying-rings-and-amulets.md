@@ -1,7 +1,7 @@
-In SLASH'EM Extended, rings can be identified by dropping them down a sink, just like in vanilla NetHack, but the chance that the ring is regurgitated and not lost was increased to 50%. Additionally, version 2.1.7 introduced the ability to identify amulets by dropping them down a toilet, which can sometimes cause the amulet to be cursed (no message is given if that happens) or rusted (with "The <amulet> rusts!" message). Amulets are preserved with a 75% chance, but the remaining 25% the amulet is not only lost, the player also gets surrounded with hostile out of depth monsters. If you can't handle those monsters, consider using phase door via technique or scroll, or another form of teleportation; a sufficiently high-level character with teleportitis can press Ctrl-T to teleport at will. Testing amulets on a no-teleport level may be a Bad Idea.
+In SLASH'EM Extended, rings can be identified by dropping them down a sink, just like in vanilla NetHack, but the chance that the ring is regurgitated and not lost was increased to 50%. Additionally, version 2.1.7 introduced the ability to identify amulets by dropping them down a toilet, which can sometimes cause the amulet to be cursed (no message is given if that happens) or rusted (with "The <amulet> rusts!" message). Amulets are preserved with a 75% chance, but the remaining 25% the amulet is not only lost, the player also gets surrounded with hostile out of depth monsters. If you can't handle those monsters, consider using phase door via technique or scroll, or another form of teleportation; a sufficiently high-level character with teleportitis can press Ctrl-T to teleport at will. Testing amulets on a no-teleport level may be a [Bad Idea](Bad-Idea.md).
 
 ## Identifying rings with a sink
-All rings may be identified by dropping them into sinks.
+All [ring](ring.md)s may be identified by dropping them into sinks.
 The sink will show an effect depending on the type of ring.
 Rings of searching and slow digestion will never be lost; all other rings will be lost down the drain with 50% probability.
 
@@ -14,46 +14,46 @@ If these are not the case, you will just get "You hear the ring bouncing down th
 
 | NetHack message | Type of ring | Notes |
 | --- | --- | --- |
-| You thought your [ring] got lost in the sink, but there it is! | searching | Ring is not lost |
-| The ring is regurgitated! | slow digestion | Ring is not lost |
-| The sink quivers upward for a moment. | levitation |  |
-| You smell rotten fruit. | poison resistance |  |
-| Static electricity surrounds the sink. | shock resistance |  |
-| You hear loud noises coming from the drain. | conflict |  |
-| The water flow seems fixed. | sustain ability |  |
-| The water flow seems stronger now. | gain strength (at least +0) |  |
-| The water flow seems weaker now. | gain strength (-1 or worse) |  |
-| The water flow seems greater now. | gain constitution (at least +0) |  |
-| The water flow seems lesser now. | gain constitution (-1 or worse) |  |
-| The water flow hits the drain. | increase accuracy (at least +0) |  |
-| The water flow misses the drain. | increase accuracy (-1 or worse) |  |
-| The water's force seems greater now. | increase damage (at least +0) |  |
-| The water's force seems smaller now. | increase damage (-1 or worse) |  |
-| Several flies buzz around the sink. | meat ring |  |
-| Several flies buzz angrily around the sink. | aggravate monster |  |
-| Suddenly, <item> vanish(es) from the sink! | hunger | An item must be on the sink. Some items may resist.**Note:** do.c|324|comment=Balls and chains bound to you will resist, whereas normal objects will resist with 1% chance, artifacts with 99% chance, and unique items and the Amulet always |
-| The faucets flash brightly for a moment. | adornment | Does not distinguish negative enchantment |
-| The sink looks as good as new. | regeneration |  |
-| You don't see anything happen to the sink. | invisibility |  |
-| You see the ring slide right down the drain! | free action |  |
-| You see some air in the sink. | see invisible |  |
-| The sink seems to blend into the floor for a moment. | stealth |  |
-| The hot water faucet flashes brightly for a moment. | fire resistance |  |
-| The cold water faucet flashes brightly for a moment. | cold resistance |  |
-| The sink looks nothing like a fountain. | protection from shape changers |  |
-| The sink glows silver for a moment. | protection (at least +0) |  |
-| The sink glows black for a moment. | protection (-1 or worse) |  |
-| The sink glows white for a moment. | warning |  |
-| The sink momentarily vanishes. | teleportation |  |
-| The sink looks like it is being beamed aboard somewhere. | teleport control |  |
-| The sink momentarily looks like a fountain. | polymorph |  |
-| The sink momentarily looks like a regularly erupting geyser. | polymorph control |  |
-| The sink looks groovy. | mood ring |  |
-| You hear loud snores coming from the drain. | sleeping |  |
-| The water flow seems faster now. | gain dexterity (at least +0) |  |
-| The water flow seems slower now. | gain dexterity (-1 or worse) |  |
-| The water flow seems quicker now. | gain intelligence or gain wisdom (at least +0) |  |
-| The water flow seems duller now. | gain intelligence or gain wisdom (-1 or worse) |  |
+| You thought your [ring] got lost in the sink, but there it is! | [searching](ring-of-searching.md) | Ring is not lost |
+| The ring is regurgitated! | [slow digestion](ring-of-slow-digestion.md) | Ring is not lost |
+| The sink quivers upward for a moment. | [levitation](ring-of-levitation.md) |  |
+| You smell rotten [fruit](fruit.md). | [poison resistance](ring-of-poison-resistance.md) |  |
+| Static electricity surrounds the sink. | [shock resistance](ring-of-shock-resistance.md) |  |
+| You hear loud noises coming from the drain. | [conflict](ring-of-conflict.md) |  |
+| The water flow seems fixed. | [sustain ability](ring-of-sustain-ability.md) |  |
+| The water flow seems stronger now. | [gain strength](ring-of-gain-strength.md) (at least +0) |  |
+| The water flow seems weaker now. | [gain strength](ring-of-gain-strength.md) (-1 or worse) |  |
+| The water flow seems greater now. | [gain constitution](ring-of-gain-constitution.md) (at least +0) |  |
+| The water flow seems lesser now. | [gain constitution](ring-of-gain-constitution.md) (-1 or worse) |  |
+| The water flow hits the drain. | [increase accuracy](ring-of-increase-accuracy.md) (at least +0) |  |
+| The water flow misses the drain. | [increase accuracy](ring-of-increase-accuracy.md) (-1 or worse) |  |
+| The water's force seems greater now. | [increase damage](ring-of-increase-damage.md) (at least +0) |  |
+| The water's force seems smaller now. | [increase damage](ring-of-increase-damage.md) (-1 or worse) |  |
+| Several flies buzz around the sink. | [meat ring](meat-ring.md) |  |
+| Several flies buzz angrily around the sink. | [aggravate monster](ring-of-aggravate-monster.md) |  |
+| Suddenly, <item> vanish(es) from the sink! | [hunger](ring-of-hunger.md) | An item must be on the sink. Some items may resist.**Note:** do.c|324|comment=Balls and chains bound to you will resist, whereas normal objects will resist with 1% chance, artifacts with 99% chance, and [unique item](unique-item.md)s and the [Amulet](Amulet-of-Yendor.md) always |
+| The faucets flash brightly for a moment. | [adornment](ring-of-adornment.md) | Does not distinguish negative enchantment |
+| The sink looks as good as new. | [regeneration](ring-of-regeneration.md) |  |
+| You don't see anything happen to the sink. | [invisibility](ring-of-invisibility.md) |  |
+| You see the ring slide right down the drain! | [free action](ring-of-free-action.md) |  |
+| You see some air in the sink. | [see invisible](ring-of-see-invisible.md) |  |
+| The sink seems to blend into the floor for a moment. | [stealth](ring-of-stealth.md) |  |
+| The hot water faucet flashes brightly for a moment. | [fire resistance](ring-of-fire-resistance.md) |  |
+| The cold water faucet flashes brightly for a moment. | [cold resistance](ring-of-cold-resistance.md) |  |
+| The sink looks nothing like a fountain. | [protection from shape changers](ring-of-protection-from-shape-changers.md) |  |
+| The sink glows silver for a moment. | [protection](ring-of-protection.md) (at least +0) |  |
+| The sink glows black for a moment. | [protection](ring-of-protection.md) (-1 or worse) |  |
+| The sink glows white for a moment. | [warning](ring-of-warning.md) |  |
+| The sink momentarily vanishes. | [teleportation](ring-of-teleportation.md) |  |
+| The sink looks like it is being beamed aboard somewhere. | [teleport control](ring-of-teleport-control.md) |  |
+| The sink momentarily looks like a fountain. | [polymorph](ring-of-polymorph.md) |  |
+| The sink momentarily looks like a regularly erupting geyser. | [polymorph control](ring-of-polymorph-control.md) |  |
+| The sink looks groovy. | [mood ring](mood-ring.md) |  |
+| You hear loud snores coming from the drain. | [sleeping](ring-of-sleeping.md) |  |
+| The water flow seems faster now. | [gain dexterity](ring-of-gain-dexterity.md) (at least +0) |  |
+| The water flow seems slower now. | [gain dexterity](ring-of-gain-dexterity.md) (-1 or worse) |  |
+| The water flow seems quicker now. | [gain intelligence](ring-of-gain-intelligence.md) or [gain wisdom](ring-of-gain-wisdom.md) (at least +0) |  |
+| The water flow seems duller now. | [gain intelligence](ring-of-gain-intelligence.md) or [gain wisdom](ring-of-gain-wisdom.md) (-1 or worse) |  |
 | The water flow seems harder now. | cursed ring of practice |  |
 | The water flow seems easier now. | noncursed ring of practice |  |
 | The water's power seems greater now. | ring of heavy attack (at least +0) |  |
@@ -106,7 +106,7 @@ If these are not the case, you will just get "You hear the ring bouncing down th
 | Waterdrops are quickly running down the drain. | ring of discount action |  |
 
 ## Identifying amulets with a toilet
-All amulets may be identified by dropping them into toilets.
+All [amulet](amulet.md)s may be identified by dropping them into toilets.
 The toilet will show an effect depending on the type of amulet.
 After receiving the message you will be given the opportunity to name the kind of amulet you dropped, but only if you have not already named it.
 Of course, if you have a duplicate of the amulet you dropped, you can always name that instead.

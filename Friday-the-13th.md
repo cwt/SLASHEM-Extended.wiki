@@ -1,4 +1,4 @@
-On a Friday the 13th, SLASH'EM Extended makes a bunch of gameplay changes designed to significantly increase game difficulty. There's also the "elmstreet" birth option that mirrors this effect, which can be activated by adding the following line to the configuration file:
+On a Friday the 13th, [SLASH'EM Extended](SLASH'EM-Extended.md) makes a bunch of gameplay changes designed to significantly increase game difficulty. There's also the "elmstreet" birth option that mirrors this effect, which can be activated by adding the following line to the configuration file:
 
 <code>OPTIONS=elmstreet</code>
 
