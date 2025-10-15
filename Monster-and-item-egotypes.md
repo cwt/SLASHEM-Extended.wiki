@@ -1,6 +1,6 @@
 This page lists the various egotypes that monsters and items can have in Slash'EM Extended, including descriptions of what they do.
 
-== Monster Egotypes ==
+## Monster Egotypes
 
 Every monster can be created with egotypes, in which case it will be highlighted yellow. Monsters can also gain egotypes via the wand or potion of mutation, and lose them by getting cancelled.
 
@@ -107,7 +107,7 @@ It is theoretically possible for monsters to have dozens of egotypes, which will
 * Witherer - monster erodes player's armor in melee, even if said armor is erodeproof or of a material not subject to erosion
 * Wrapper - monster wraps the player in melee, possibly drowning them in water or lava
 
-== Item Egotypes ==
+## Item Egotypes
 
 Only armors (including gloves, boots, helmets, shields, cloaks and shirts) can currently have an egotype, and every item can only have one egotype. They can be generated with them, or occasionally an item will gain a random egotype by a scroll of enchant armor.
 

@@ -1,6 +1,6 @@
 This page is meant to display all the new options and hotkeys (including extended commands) that are specific to SLASH'EM Extended, so that players are aware of their existence.
 
-== Options ==
+## Options
 
 * bash_reminder - default TRUE, can be set in-game. If it's on, bashing with a launcher, polearm or unlit lightsaber will periodically remind the player that they're not using their weapon effectively, and clumsily throwing arrows or other projectiles without the corresponding launcher will do the same. Can be turned off if the player finds the messages annoying, at the risk of not realizing that one is doing scratch damage.
 * death_explore - default TRUE, can be set in-game. Not available on public servers. If it's on, dying under circumstances where the player doesn't leave a bones file gives a prompt whether they want to continue in explore mode, as an alternative to closing the game.
@@ -27,7 +27,7 @@ This page is meant to display all the new options and hotkeys (including extende
 
 * askforalias - default FALSE, has to be set in the options file. If it's on, starting a new character allows the player to assign a name, which is especially useful on public servers that would otherwise force the character's name to always be the same as the username.
 
-== Hotkeys and extended commands ==
+## Hotkeys and extended commands
 
 * Ctrl-U or #removeimarkers - Removes all gray I markers (which represent unseen monsters) from the current dungeon level. This prevents the player from losing a turn when moving into a marker after the monster has already moved away, or needing to prefix their movement with m in order to not lose a turn (which can result in not automatically picking up items from that square or other undesirable effects). If the nasty trap effect is active where every keypress adds a new faux I marker to the current dungeon level, playing the game without knowing of the existence of this command can be very frustrating.
 * #mark - Marks an item as undroppable for pets. It only affects that particular item, not all items of the same base type. You can then drop the item on the ground and hope that the pet picks it up. Beware: if you have several pets, you need to make sure that the correct one picks up the item, because once it's been picked up by the pet, it won't be dropped again no matter what (unless the pet dies)! This can be useful for equipping a pet with items that it would use situationally, such as wands of polymorph (used only if the pet is low on health or low-level) or ranged weapons (used only if the pet is hit by a monster's ranged attack, as pets aren't coded to offensively fire ranged weapons at other monsters).

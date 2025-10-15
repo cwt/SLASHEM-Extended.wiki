@@ -38,7 +38,7 @@ SLASH'EM Extended adds a whole bunch of new skills to the game. This page attemp
 * '''Vaapad''' increases damage with double lightsabers that have both blades lit.
 * '''Wedi''' increases the damage a player's lightsaber does with the #force command, and also improves digging speed when using #force at a wall with the lit lightsaber.
 
-=== Magic cancellation ===
+### Magic cancellation
 
 |MC|
 |Restricted/Unskilled|
@@ -61,7 +61,7 @@ SLASH'EM Extended adds a whole bunch of new skills to the game. This page attemp
 |10|92,5|93,4|94,3|95,2|96,1|97|
 |11|93,18|94|94,81|95,64|96,45|97,27|
 
-=== Techniques unlocked by skills ===
+### Techniques unlocked by skills
 
 Certain skills, or in some cases certain combinations of skills, can unlock techniques if the skill level is high enough. These techniques are learned permanently, i.e. they remain known even if the player later loses knowledge in the involved skills. This means that if the player runs out of skill points but wants to unlock more skill-related techniques, one way would be to drain skills or experience levels on purpose to be able to redistribute them. The following skills will unlock techniques (note that the skill levels given are minimum requirements; if the player's skill level is higher than the requirement, e.g. because the character started with a high skill level, the technique will still be learned; if several skills are mentioned, all of those have to be high enough at the same time to actually unlock the technique):
 * Any weapon skill at skilled = disarm

@@ -1,6 +1,6 @@
 In SLASH'EM Extended, rings can be identified by dropping them down a sink, just like in vanilla NetHack, but the chance that the ring is regurgitated and not lost was increased to 50%. Additionally, version 2.1.7 introduced the ability to identify amulets by dropping them down a toilet, which can sometimes cause the amulet to be cursed (no message is given if that happens) or rusted (with "The <amulet> rusts!" message). Amulets are preserved with a 75% chance, but the remaining 25% the amulet is not only lost, the player also gets surrounded with hostile out of depth monsters. If you can't handle those monsters, consider using phase door via technique or scroll, or another form of teleportation; a sufficiently high-level character with teleportitis can press Ctrl-T to teleport at will. Testing amulets on a no-teleport level may be a Bad Idea.
 
-== Identifying rings with a sink ==
+## Identifying rings with a sink
 All rings may be identified by dropping them into sinks.
 The sink will show an effect depending on the type of ring.
 Rings of searching and slow digestion will never be lost; all other rings will be lost down the drain with 50% probability.
@@ -105,7 +105,7 @@ If these are not the case, you will just get "You hear the ring bouncing down th
 | A portcullis crashes onto the sink, but the sink is unharmed! | ring of immunity to drawbridges |  |
 | Waterdrops are quickly running down the drain. | ring of discount action |  |
 
-== Identifying amulets with a toilet ==
+## Identifying amulets with a toilet
 All amulets may be identified by dropping them into toilets.
 The toilet will show an effect depending on the type of amulet.
 After receiving the message you will be given the opportunity to name the kind of amulet you dropped, but only if you have not already named it.

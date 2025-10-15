@@ -10,7 +10,7 @@ This variant is actively being developed by the dev team of User:Bluescreenofdea
 
 The [https://www.reddit.com/r/slashemextended/ subreddit] can also be used for discussion about the game.
 
-==Getting started==
+## Getting started
 This section is a '''must read''' for new players. It tries to give advice on a number of topics. If you never played a NetHack variant before, especially check out the bolded parts.
 
 '''Shift-O opens the options menu. The option to switch the movement keys between vi-like keys (hjkl) and the number pad is the number_pad option. Be sure to set it so that you can move around the dungeon comfortably!'''
@@ -61,12 +61,12 @@ A list of known bugs that should be removed in future versions. Players with cod
 
 [Friday the 13th](Friday-the-13th.md), playing on the unlucky day also makes SLASH'EM Extended much harder, and for those who don't want to wait for that date, there's another special playing mode that also enables these difficulty elements!
 
-==Statistics==
+## Statistics
 
 **Note:** update these stats! currently they are for version 2.70
 Numbers for the stat lovers: The current version of Slash'EM Extended has 34611 monster species, 6643 objects and object appearances, 2225 artifacts and 535 trap types. There is a total of 165 playable roles and 261 playable races.
 
-==Roles and Races==
+## Roles and Races
 * Allowed all combinations of role/race/alignment. A lawful elven rogue is possible, you can choose to be a chaotic male orcish Valkyrie, or roll out that cookie-cutter droven Monk! Of course you can play as a lawful convict, too. :-)
 * Applied the Convict patch.
 
@@ -89,9 +89,9 @@ Numbers for the stat lovers: The current version of Slash'EM Extended has 34611 
 * Version v85 adds 27 new playable roles and also a playable Spirit race that can phase through walls.
 * Version v108 allows players to play hybrid races, combining the effects of several playable races in one character.
 
-==Game Mechanics==
+## Game Mechanics
 
-===Core Gameplay===
+### Core Gameplay
 * In order to win, the player must descend down to dungeon level 100 where the Amulet of Yendor can be found, take it through the Yendorian Tower and visit three side branches, then return to Moloch's Sanctum and take the Amulet all the way from there to the Astral Plane.
 * Greatly increased carrying capacity to reduce the tedium of building stashes and inventory management. Your maximum carry capacity can exceed 1000 units, and you can raise your stats (strength, constitution etc.) beyond their normal maximum.
 * All characters start out with several new scrolls. Scrolls of healing, standard id, phase door, mana and cure will be in the starting inventory, and cannot be polymorphed, blanked or changed in any other way.
@@ -106,7 +106,7 @@ Numbers for the stat lovers: The current version of Slash'EM Extended has 34611 
 * All skills that aren't restricted to a role can be improved to at least Expert level. Version v82 allows some skills to be taken to Master/Legendary/Wizard/Grand Master levels and makes sure those higher skill levels actually grant bonuses. [More detail on skills can be found here](Skills-in-Slash'EM-Extended.md).
 * Having a property both intrinsically and extrinsically works better than having only one of the two. For resistances, this generally means single resistance gives 75% chance of avoiding damage from that element and double resistance gives 95% safety. This effect also applies to detrimental properties like hunger, polymorphitis or map amnesia, meaning that having both the in- and extrinsic version of such a property makes the negative effects even worse.
 
-===Balance Changes===
+### Balance Changes
 * Elbereth, unicorn horns and certain other "cheap" tactics are less effective. Unihorns can randomly choose to permanently not fix a lost stat point, forcing you to get it back the hard way, and they can randomly blow up and disappear when used too often. Camping on an altar and sacrificing a lot, dropping lots of items for BUC testing or doing lots of water prayers can also randomly cause the altar to disappear. Price identification of items is no longer possible. Reflection and most resistances are no longer a 100% protection to their respective attack types (but resistance still prevents instakills). Teleport/polymorph control have a 5% chance of failure. The protection racket has also been eliminated, now the player always has to donate 4001 zorkmids to a priest for protection regardless of character level. Small, whirly, amorphous or unsolid monsters may just pass through boulders, reducing the effectiveness of boulder forts. A blessed scroll of genocide only genocides monster species with a certain chance, just as it does in the Lethe patch; however, there is always at least a 10% chance of a species actually being genocided. Invoking an artifact leads to a much higher timeout. Hitting a monster with a stoning attack (e.g. throwing a cockatrice egg at it) will only stone the monster with a 25% chance. Thrown daggers, knives and spears can break, and the same is true for applied polearms.
 * Players who stand on an active Elbereth engraving have a 1% risk per turn to be subjected to the "fear" status effect, the main effect of which is a greatly reduced to-hit rate. The effect will time out after a while, and it can also be cured with a unicorn horn. Also, standing on an active Elbereth engraving halves HP/Pw regeneration for the player.
 * Certain types of instakills (poison, touch of death etc.) are much more rare (but you should still try to get resistance).
@@ -144,7 +144,7 @@ Numbers for the stat lovers: The current version of Slash'EM Extended has 34611 
 * At the start of the game, one monster class/symbol (e.g. L or h) will be selected to become completely ungenocidable. Enlightenment may tell the player which class it is in a given game.
 * Hangup causes penalties including paralysis and a max HP/Pw reduction. If the player hangs up while paralyzed, the paralysis counter is saved so hangup can no longer be used to cheat a paralysis effect; saving the game normally is recommended.
 
-===Other Changes===
+### Other Changes
 
 * Polymorphing is a lot more fun: if the player polymorphs into a form that cannot do certain actions (opening doors, picking up items from the ground or riding a steed, for example), they can choose to try anyway, with a 33% chance of success. However, failure will result in negative effects, which may be wounded legs, paralysis, confusion, stun, blindness or hallucination. A player polymorphed into a monster will have more monster hit points if their experience level is higher, meaning a level 30 character polymorphing into a lichen won't have just a single max hit point. Also, players can't polymorph into any monster that has a base level of at least 30, and some monster types are valid polymorph forms for monsters only so the player can't polymorph into one. Version v82 also makes it less likely for uncontrolled polymorphs to turn the player into bad forms (sessile monsters, eels etc.), so the chance of polymorphing into something useful is higher. If you're playing version v83 or higher, attributes are no longer temporary while polymorphed and can actually be exercised even while polymorphed into a monster.
 * Players who can use the #youpoly command at will now have a certain amount of uses, which slowly goes up as game time passes. If the player uses up all their free polymorphs they cannot #youpoly again until the counter refills.
@@ -157,7 +157,7 @@ Numbers for the stat lovers: The current version of Slash'EM Extended has 34611 
 * Pets are smarter when deciding which monsters to attack; they now know if a monster possesses passive attacks that can kill them, and a pet that is on the verge of death stops attacking monsters entirely until it heals.
 * If a technique is ready to be used again, the player will get a notification.
 
-===Optional Difficulty Modes===
+### Optional Difficulty Modes
 * [The Evil Variant](The-Evil-Variant.md), a special playing mode that makes SLASH'EM Extended much harder in very unfair ways!
 * [Friday the 13th](Friday-the-13th.md), playing on the unlucky day also makes SLASH'EM Extended much harder, and for those who don't want to wait for that date, there's another special playing mode that also enables these difficulty elements!
 * If the character's name is "lostsoul" (without quotation marks), the character starts at Medusa depth instead of dungeon level 1, making the game much harder. The character starts on the upstairs, but any means of levelporting/branchporting are unusable for a lost soul. Source of this idea is ToME (Tales/Troubles of Middle Earth), a variant of Angband where the player can play as a lost soul, starting on the deepest floor of a very hard bonus dungeon.
@@ -167,7 +167,7 @@ Numbers for the stat lovers: The current version of Slash'EM Extended has 34611 
 * A player character named "iwbtg" (without quotation marks) will die as soon as they take any damage.
 * A player character named "Gehenna" (without quotation marks) will have praying and converting altars be useless, and the game will spawn dangerous monsters more often.
 
-==Dungeon Layout==
+## Dungeon Layout
 * New special dungeon levels, including a mall (with stronger versions of watch captains), random mazes and mines, and even a weird "plane" level with very random monster/object/terrain generation! Many existing levels also have a chance of taking on a different appearance. For example, Minetown can be "Water Minetown" instead - it's exactly what it says on the tin. Hooray for flying/levitating characters. :D
 
 * Gravestones in graveyards or barracks can have buried items, so it might be worthwhile to dig down on them.
@@ -184,7 +184,7 @@ Numbers for the stat lovers: The current version of Slash'EM Extended has 34611 
 * Traps do more damage on deeper dungeon levels, meaning arrow traps on dlvl65 aren't irrelevant anymore. Also, statue traps may be invisible. Version v83 adds over a dozen of new trap types, some of which are very nasty; having automatic searching may be much more useful now. This is even more true in version v113 or higher, which added several dozen more trap types.
 * As part of the dungeon growths patch, open squares can now "grow back" into solid rock. This applies to all levels the player has already visited, even the ones the player isn't currently on, but the rock created that way is always diggable, even on non-diggable levels.
 
-==Monsters==
+## Monsters
 
 * Monsters may use breath, spit and ranged weapon attacks even at point blank range. This means that meleeing a black dragon without reflection is no longer a good idea.
 * Added lithivore monsters that can eat stone, glass, gems and bone. The rock mole is an example for a monster with this trait (it also keeps its metallivore trait); players may polymorph into one to eat a cursed lodestone.
@@ -212,7 +212,7 @@ Numbers for the stat lovers: The current version of Slash'EM Extended has 34611 
 * Monster spawns on the Quest levels are no longer only the fixed role-specific ones; instead, there is about a 14% chance of a randomly generated monster on the Quest levels being of the specific type. All other random spawns will just be any standard random monster.
 * The shambling horror from Sporkhack/Unnethack is in the game now. Actually, there are four different types of horror that get randomly created attributes/attacks, and they're independent from each other, meaning they all have their own random values determined at the start of a game. Some of them will likely be complete "trainwreck" monsters, but with four of them, chances are that at least one such monster will be very dangerous. Again, credits to Patric Mueller and the Sporkhack devteam for this idea. There are also some pre-defined "trainwreck" monsters, meaning they always have the same (but nonetheless weird and possibly illogical) abilities in every game. And last but not least, monsters may have a "randomizer" attack that chooses any random attack type every time they attack; due to the possibility of them getting the touch of death or similar evil attack types, they will only appear late in the game.
 
-==Interface and Commands==
+## Interface and Commands
 * Looking at a monster will show its base statistics (idea from UnNetHackPlus).
 * In the inventory screen, hitting the letter key for an object will display some basic information about it.
 * The force extended command can be used on monsters to deal a little bit of damage. This attack doesn't miss, and a high-level character might push the monster back a square, but it costs some mana (cheaper for Jedi).
@@ -222,7 +222,7 @@ Numbers for the stat lovers: The current version of Slash'EM Extended has 34611 
 * New options for customizing the bottom status line: showmc, showmovement, showlongstats. They can be turned off on terminals that don't support 25 lines.
 * Trying to walk on a square occupied by a boulder will now allow the player to choose whether they want to "squeeze" onto the square (if they were able to do so to begin with). This prevents the player from suffering nasty luck penalties on Sokoban through no fault of their own. Also, the following acts couldn't actually be used to bypass anything on Sokoban and are therefore no longer counted as cheating: jumping, throwing a heavy iron ball, or throwing anything while levitating.
 
-==Items==
+## Items
 * Picking up items from or dropping items on the ground no longer consumes a turn.
 * Allowed almost all types of items to be generated randomly, including bullets, dragon scale mail, athames etc. Powerful items are incredibly rare, though.
 * Unidentified items can now merge onto (partly) identified ones, thereby identifying them as well. For example, if the player has a stack of 5 uncursed scrolls of healing and picks up another one that is also uncursed, it will merge to form a stack of 6 uncursed scrolls of healing, even if the player didn't know the BUC status of the newly picked up one. This means that identifying that large stack of uncursed +0 daggers is no longer a bad thing, because new daggers can still merge onto that stack.
@@ -240,7 +240,7 @@ Numbers for the stat lovers: The current version of Slash'EM Extended has 34611 
 * Cursed luck/healthstones cannot be dropped, and the player cannot otherwise remove them from their main inventory either (similar to loadstones).
 * Reading spellbooks that are out of charges is dangerous.
 
-=== Magic cancellation ===
+### Magic cancellation
 
 Magic cancellation now works differently. Here's the respective chances (percentages) of avoiding negative effects like drain life or disenchantment depending on the player's MC and spirituality skill:
 
@@ -261,18 +261,18 @@ Magic cancellation now works differently. Here's the respective chances (percent
 
 Armor pieces have MC values from 1 to 9, and the highest single value is the player's actual MC, which can be seen on the character stats display with the showmc option. There are a few ways to get more MC, e.g. by casting magic shield or being an inka, allowing the player's MC to reach values of 10 or higher.
 
-==Ancestors and descendants==
+## Ancestors and descendants
 
 Slash'Em Extended has a successor called SlashTHEM, which stopped pulling bugfixes and features from Slash'EM Extended at version v100 though and instead decided to roll back most things to what they used to be like in SLASH'EM, and was confirmed by its developer to no longer be considered a fork of Slash'EM Extended. However, it is also possible to play "SlashTHEM Extended" by picking the Soviet race in Slash'EM Extended, which makes the game behave in a way similar to SlashTHEM.
 
 It ought be noted that SlashTHEM, unlike everything else in this timeline, does not add stuff based on SLASH'EM Extended, but rather reverts many of its changes and makes its own all-new changes instead, some of which were then ported to SLASH'EM Extended. Based on the raw amount of new features and other changes, SLASH'EM Extended has by far the most, while SlashTHEM has "only" slightly more than regular SLASH'EM. Also, the last commit to SlashTHEM was in July 2016, after which the project became abandoned, while SLASH'EM Extended kept being actively developed.
 
-==Obtaining==
+## Obtaining
 ''Slash'EM Extended'' is currently being hosted at em.slashem.me (ssh slashem@slashem.me).
 
 The windows version may also run on Unix systems with [https://en.wikipedia.org/wiki/Wine_(software) Wine] or other emulator tools. For UNIX systems: It should compile in Linux systems, they will probably be problems in BSDs and Macs.
 
-===Compiling on unix===
+### Compiling on unix
 Here how to compile it on most unices.  If it doesn't work then go [https://github.com/SLASHEM-Extended/SLASHEM-Extended/issues/new make an issue] or [irc://irclibera.chat/em.slashem.me complain on] IRC.
 
 * Install what you'll need.  On Debian-based systems (including Ubuntu and Linux Mint):
@@ -307,7 +307,7 @@ You get the picture.  You need ncurses, bison, flex, and GNU make.
 
 On FreeBSD (and probably on other BSDs too) the binary will be in `~/slex`
 
-==External links==
+## External links
 * [https://github.com/SLASHEM-Extended/SLASHEM-Extended/raw/master/slashemextended.zip Slash'EM Extended binary for Windows]
 * [https://github.com/SLASHEM-Extended/SLASHEM-Extended Slash'EM Extended source code (github)]
 * [Bluescreenofdeath's user talk page](https://github.com/SLASHEM-Extended/SLASHEM-Extended/wiki/User_talk:Bluescreenofdeath)

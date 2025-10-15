@@ -55,7 +55,7 @@ Turning on the "materialglyph" option will show abbreviations for items' materia
 |Scrap|Metallic|y|y|n|y||
 |Alloy|Metallic|y|y|n|n||
 
-== Material-changing scrolls ==
+## Material-changing scrolls
 There are scrolls of inferior, regular and superior material, which can be used to change the material of a base item to another randomized type. Doing this will notably affect all copies of the item in question, both ones that exist at that time and all that get generated in future, for that current game. So if the player e.g. turns a dagger (which is made of iron by default) into one made of chrome, then all daggers are made of chrome, but orcish, elven etc. daggers won't be affected because they're a different base item.
 
 The list of possible materials are as follows:
